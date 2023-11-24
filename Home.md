@@ -45,7 +45,7 @@ jalr x0, 0(x1)
 
 **x0**:  the address of the next instruction after the jump, will be stored in register x0.
 
-**0(x1)**: This is the offset addressing mode. It means the address to jump to is calculated by adding the value stored in register x1 to the offset of 0. In other words, it's a direct jump to the address contained in x1.**
+**0(x1)**: This is the offset addressing mode. It means the address to jump to is calculated by adding the value stored in register x1 to the offset of 0. In other words, it's a direct jump to the address contained in x1.
 
 ### Caller
 
