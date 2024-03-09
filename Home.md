@@ -55,6 +55,23 @@ The program that initiate a procedure and provides the necessary parameter value
 
 A procedure that executes a series of stored instructions based on parameters provided by the caller and then returns control to the caller.
 
+# Registers in RISC -V
+Symbolic Name | Number | Usage 
+-- | -- | --
+zero | 0 | Hard-wired zero
+ra | 1 | Return address
+sp | 2 | Stack pointer 
+gp | 3 | Global pointer
+tp | 4 | Thread pointer
+t0 | 5 | Temporary / alternative link register
+t1 - t2 | 6 - 7 | Temporaries
+s0/fp | 8 | Saved registers/Frame pointer
+s1 | 9 | Saved register
+a0-a1 | 10-11 | Functional arguments/Return values
+a2-a7 | 12-17 | Functional arguments
+s2-s11 | 18-27 | Saved registers
+t3-t6 | 28-31 | Temporaries
+
 
 
 
